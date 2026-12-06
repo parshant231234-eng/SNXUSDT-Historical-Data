@@ -8,9 +8,9 @@ An institutional-grade, open-source archive of cleaned, standardized, and valida
 - **Symbol:** `SNXUSDT`
 - **Market:** Binance Spot
 - **Timeframe:** 1 Minute (`1m`)
-- **Total Months:** `77` months
-- **Total Candles:** `3,358,817` 1-minute candles
-- **Historical Range:** `2020-07-09 12:00:00` to `2026-11-28 23:59:00` (UTC)
+- **Total Months:** `78` months
+- **Total Candles:** `3,366,017` 1-minute candles
+- **Historical Range:** `2020-07-09 12:00:00` to `2026-12-05 23:59:00` (UTC)
 - **Schema:** `timestamp, datetime_utc, open, high, low, close, volume, quote_volume, trade_count, taker_buy_volume, taker_buy_quote_volume`
 
 ---
@@ -33,7 +33,7 @@ Load any month directly from GitHub's raw CDN without cloning the repository:
 ```python
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/parshant231234-eng/SNXUSDT-Historical-Data/main/1m/2026/11/SNXUSDT_1m_2026-11.csv"
+url = "https://raw.githubusercontent.com/parshant231234-eng/SNXUSDT-Historical-Data/main/1m/2026/12/SNXUSDT_1m_2026-12.csv"
 df = pd.read_csv(url)
 print(df.head())
 ```
